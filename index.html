@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Follow Count — Live Follower Counter</title>
+  <style>
+    :root {
+      --ink: #141414;
+      --muted: #4a4a4a;
+      --rule: #e2e2e2;
+      --bg: #ffffff;
+      --accent: #1f4f4a;
+      --studio: #a6a9ae;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: var(--bg); }
+    body {
+      font-family: Inter, Geist, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    header {
+      text-align: center;
+      padding: 3.75rem 1.5rem 2.5rem;
+    }
+    .wordmark {
+      font-size: 2.5rem;
+      font-weight: 650;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+    .tagline {
+      margin-top: 0.6rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 500;
+    }
+    .tiers {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.75rem;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    .card {
+      border: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+    }
+    .card-photo {
+      background: var(--studio);
+      aspect-ratio: 16 / 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .card-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .card-body {
+      padding: 1.5rem 1.5rem 1.7rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-body h2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
+    }
+    .price {
+      font-size: 1.85rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin: 0.15rem 0 0.25rem;
+    }
+    .ship {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 0.9rem;
+    }
+    .offer { min-height: 0; }
+    @media (min-width: 761px) {
+      .offer { min-height: 4.35rem; }
+    }
+    .card-body p {
+      font-size: 1.02rem;
+      margin: 0 0 0.85rem;
+    }
+    .card-body p:last-child { margin-bottom: 0; }
+    .card-body .caption {
+      margin-top: auto;
+      padding-top: 0.9rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    main {
+      max-width: 36rem;
+      margin: 0 auto;
+      padding: 3.25rem 1.5rem 5rem;
+    }
+    main p {
+      margin: 0 0 1.45rem;
+      font-size: 1.05rem;
+    }
+    main p:last-child { margin-bottom: 0; }
+    .platforms {
+      margin-top: 2.5rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--rule);
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+    .platforms .list {
+      color: var(--ink);
+      font-weight: 500;
+      margin-bottom: 0.4rem;
+    }
+    @media (max-width: 760px) {
+      header { padding: 2.5rem 1.2rem 1.75rem; }
+      .wordmark { font-size: 1.9rem; }
+      .tagline { font-size: 0.72rem; letter-spacing: 0.14em; }
+      .tiers {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+        padding: 0 1.15rem;
+      }
+      .card-body { padding: 1.25rem 1.2rem 1.4rem; }
+      .price { font-size: 1.65rem; }
+      main { padding: 2.25rem 1.25rem 3.5rem; }
+      main p { font-size: 1.02rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wordmark">Follow Count</div>
+    <div class="tagline">Live Follower Counter</div>
+  </header>
+
+  <section class="tiers">
+    <article class="card">
+      <div class="card-photo">
+        <img
+          src="plain-mockup.png"
+          alt="A plain Follow Count box with the words Follow Count across the top and a screen below. The number on the screen is example data."
+          width="1286"
+          height="804">
+      </div>
+      <div class="card-body">
+        <h2>Follow Count</h2>
+        <div class="offer">
+          <div class="price">$29.99</div>
+          <p class="ship">$30 shipped to your door.</p>
+        </div>
+        <p>Not branded. You configure it to follow your username on whatever social media you have. Fun to keep in the background, and cheap enough to be an impulse buy.</p>
+        <p class="caption">The number on the screen is example data.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-photo">
+        <img
+          src="example.png"
+          alt="An example branded Follow Count unit made for Slot Grill, with the Slot Grill logo on the left, a screen in the middle, and a QR code on the right. The number on the screen is example data."
+          width="1616"
+          height="1010">
+      </div>
+      <div class="card-body">
+        <h2>Branded</h2>
+        <div class="offer">
+          <div class="price">$99</div>
+        </div>
+        <p>Your logo and a QR code. People scan it, pull up your social media, and follow you.</p>
+        <p class="caption">An example of what we can make for you. This one was made for Slot Grill. The number on the screen is example data.</p>
+      </div>
+    </article>
+  </section>
+
+  <main>
+    <p>A perfect way to gain local presence for your business, or grow your audience worldwide.</p>
+
+    <p>Keep it in the background during live videos or the videos you post. It’s especially fun during live videos: viewers pull it up, follow you, and see the number increase.</p>
+
+    <p>In your storefront or shop, customers scan the QR code, see your social media presence, and follow you for updates and coupons. They see the count increase.</p>
+
+    <p>Cheap entertainment and a fun way to grow your customer base.</p>
+
+    <p>Nail technicians and hair stylists: clients can follow you to keep up with your schedule.</p>
+
+    <div class="platforms">
+      <p class="list">Facebook, Instagram, X, TikTok, YouTube, Pinterest, and Rumble.</p>
+      <p>YouTube shows subscribers.</p>
+    </div>
+  </main>
+</body>
+</html>
